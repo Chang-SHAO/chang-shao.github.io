@@ -6,7 +6,7 @@ main:
     authors: <strong>Chang Shao</strong>, Shi Cheng, Nana Pu, Jing Jiang, Yuhui Shi
     conference_short: ASOC
     conference: Applied Soft Computing
-    year: 2026
+    year: 2027
     pdf: https://doi.org/10.1016/j.asoc.2026.116862
     code: https://github.com/dynoptimization/pydmoo
     # page:
