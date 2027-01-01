@@ -30,6 +30,7 @@
   <li><a href="https://www.sciencedirect.com/journal/pattern-recognition-letters"><autocolor>Pattern Recognition Letters</autocolor></a></li>
   <li><a href="https://onlinelibrary.wiley.com/journal/15320634"><autocolor>Concurrency and Computation: Practice and Experience</autocolor></a></li>
   <li><a href="https://onlinelibrary.wiley.com/journal/8503"><autocolor>Complexity</autocolor></a></li>
+  <li><a href="https://www.sciencedirect.com/journal/machine-learning-with-applications"><autocolor>Machine Learning with Applications</autocolor></a></li>
 </ul>
 
 <!-- <h4 class="sub-heading">Conference Reviewer</h4>
